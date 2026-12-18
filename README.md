@@ -4,11 +4,11 @@ Verilənlər bazası fənni üzrə SQL layihəsi (Payız 2026).
 
 ## Müəlliflər
 
-| Ad Soyad | Tələbə ID |
-|---|---|
-| Toğrul Mehdiyev | _ID_ |
-| Türkan Dadaşova | _ID_ |
-| Nərgiz Məmmədova | _ID_ |
+| Ad Soyad | 
+|---|
+| Toğrul Mehdiyev | 
+| Türkan Dadaşova | 
+| Nərgiz Məmmədova | 
 
 ## Layihə haqqında
 
